@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1566440962454692" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5L43M13ZYT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5L43M13ZYT');
+</script>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "z599jkwoy9");
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如何計算百分比——三個公式與實例解說 | Loona</title>
+<meta name="description" content="學習如何用三個簡單公式計算百分比：求一個數的百分之幾、求一個數是另一個數的百分之幾，以及百分比增加或減少——並附成績、折扣與小費的實例解說。">
+<link rel="canonical" href="https://loonaautomation.com/zh-hant/guides/how-to-calculate-percentage.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loona Automation">
+<meta property="og:title" content="如何計算百分比——三個公式與實例解說 | Loona">
+<meta property="og:description" content="學習如何用三個簡單公式計算百分比：求一個數的百分之幾、求一個數是另一個數的百分之幾，以及百分比增加或減少——並附成績、折扣與小費的實例解說。">
+<meta property="og:url" content="https://loonaautomation.com/zh-hant/guides/how-to-calculate-percentage.html">
+<meta property="og:image" content="https://loonaautomation.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何計算百分比——三個公式與實例解說 | Loona">
+<meta name="twitter:description" content="學習如何用三個簡單公式計算百分比：求一個數的百分之幾、求一個數是另一個數的百分之幾，以及百分比增加或減少——並附成績、折扣與小費的實例解說。">
+<meta name="twitter:image" content="https://loonaautomation.com/og-image.jpg">
+<meta name="theme-color" content="#062e2a">
+<link rel="icon" type="image/png" sizes="32x32" href="https://loonaautomation.com/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://loonaautomation.com/icon-192.png">
+<link rel="apple-touch-icon" href="https://loonaautomation.com/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/","email":"info@loonaautomation.com","founder":{"@type":"Person","name":"Aurang Zeb Loona"},"logo":"https://loonaautomation.com/icon-512.png"},{"@type":"Article","headline":"如何計算百分比——三個公式與實例解說","description":"學習如何用三個簡單公式計算百分比：求一個數的百分之幾、求一個數是另一個數的百分之幾，以及百分比增加或減少——並附成績、折扣與小費的實例解說。","image":"https://loonaautomation.com/og-image.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://loonaautomation.com/zh-hant/guides/how-to-calculate-percentage.html"},"url":"https://loonaautomation.com/zh-hant/guides/how-to-calculate-percentage.html","author":{"@type":"Person","name":"Aurang Zeb Loona"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/","logo":{"@type":"ImageObject","url":"https://loonaautomation.com/icon-512.png"}}}]}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+</head>
+<body>
+<header class="site"><img src="../logo.png" alt="Loona Automation 標誌" width="44" height="44" style="border-radius:50%;vertical-align:middle"> <span class="nm">LOONA AUTOMATION</span></header>
+<main>
+<h1>如何計算百分比——三個公式與實例解說</h1>
+
+<p>百分比無處不在：考試成績、商店折扣、銀行利息、薪資變動與餐廳小費，都以百分比表示。然而許多人一遇到百分比問題就僵住，因為困難的部分很少是數字本身——而是知道問題要求的是哪個公式。好消息是，幾乎每個日常百分比問題都只是三種類型之一。學會辨認這三種，您就能在幾秒內回答任何一種。</p>
+
+<h2>百分比究竟是什麼</h2>
+<p>「percent」這個詞源自拉丁語 <em>per centum</em>，意為「每一百個之中」。百分比其實就是分母為 100 的分數。所以 25% 表示 100 個之中的 25 個，與分數 25/100、小數 0.25 以及四分之一相同。同樣地，50% 是 100 個之中的 50 個，也就是二分之一；100% 則是全部——100 個之中的 100 個。</p>
+<p>把百分比換成小數，就把它除以 100：15% 變成 0.15，7.5% 變成 0.075。把小數換成百分比，就乘以 100：0.6 變成 60%。下面的每個公式都用到這兩個動作。</p>
+
+<h2>類型 1：Y 的 X% 是多少？</h2>
+<p>這是最常見的問題。商店提供 15% 的折扣、食譜需要一袋的 30%，或者您想留下某個百分比的小費。公式是：</p>
+<p><strong>結果 = (X ÷ 100) × Y</strong></p>
+<p><strong>實例：</strong> 200 的 15% 是多少？先把 15 除以 100，得到 0.15。再相乘：0.15 × 200 = 30。所以 200 的 15% 是 <strong>30</strong>。快速驗算很有幫助：200 的 10% 是 20，5% 是 10，而 20 + 10 = 30，所以答案吻合。先算出 10% 再調整，是許多日常計算都好用的心算捷徑——把小數點向左移一位得到 10%，將它減半得到 5%，加倍則得到 20%。</p>
+
+<h2>類型 2：X 是 Y 的百分之幾？</h2>
+<p>在這裡，您已經有兩個數字，想把較小的一個表示為較大的一個的百分比。考試成績、測驗分數、完成率，以及「我的預算花了多少？」這類問題都用這種方法。公式是：</p>
+<p><strong>百分比 = (X ÷ Y) × 100</strong></p>
+<p><strong>實例：</strong> 45 是 180 的百分之幾？把 45 除以 180，得到 0.25。乘以 100，得到 25。所以 45 是 180 的 <strong>25%</strong> 。驗算很容易：180 的四分之一是 45，而四分之一正好是 25%。注意順序很重要——永遠用部分除以整體。</p>
+
+<h2>類型 3：百分比增加與減少</h2>
+<p>當一個數值改變時——價格上升、薪資增長、人口下降——誠實描述這個變化的方式，是把它表示為 <em>原始</em> 數值的百分比，而不是新數值的。公式是：</p>
+<p><strong>百分比變化 = ((新數值 − 原始數值) ÷ 原始數值) × 100</strong></p>
+<p><strong>實例——增加：</strong> 每月帳單從 80 上升到 100。變化是 100 − 80 = 20。除以原始數值：20 ÷ 80 = 0.25。乘以 100：帳單增加了 <strong>25%</strong>.</p>
+<p><strong>實例——減少：</strong> 一件外套的價格從 250 下跌到 200。變化是 250 − 200 = 50。除以原始數值：50 ÷ 250 = 0.20。乘以 100：價格減少了 <strong>20%</strong>。在這兩種情況下，除以起始數值是人們最常出錯的一步——除以新數值會得出不同的、錯誤的百分比。</p>
+
+<h2>成績與考試百分比</h2>
+<p>考試成績是純粹的類型 2 問題：所得分數除以總分，再乘以 100。</p>
+<p><strong>實例：</strong> 一名學生在總分 450 中得到 342 分。把 342 除以 450，得到 0.76。乘以 100：該學生得到 <strong>76%</strong>。要計算跨科目的總百分比，把所有所得分數相加，把所有總分相加，然後對這兩個總數應用一次公式。不要簡單地平均各科的百分比，除非每個科目的總分都相同。</p>
+
+<h2>折扣、小費與日常金錢</h2>
+<p><strong>折扣</strong> 是類型 1 問題，再接著做一次減法。 <strong>實例：</strong> 一件商品售價 1,500，打八折（減價 20%）。先求 1,500 的 20%：0.20 × 1,500 = 300。這是減去的金額，所以您支付 1,500 − 300 = <strong>1,200</strong>。到達同一答案的更快途徑：如果減去 20%，您支付的是 80%，直接計算 0.80 × 1,500 = 1,200。</p>
+<p><strong>小費</strong> 的算法完全相同。 <strong>實例：</strong> 您想在一張 2,400 的餐廳帳單上給 10% 小費。百分之十可以用移動小數點求得：2,400 的 10% = <strong>240</strong>，所以要支付的總額是 2,400 + 240 = 2,640。若是 15%，先求 10%（240），減半得到 5%（120），再相加：240 + 120 = 360。</p>
+
+<h2>要避免的常見錯誤</h2>
+<ul>
+<li><strong>把百分點與百分比混淆。</strong> 如果利率從 5% 上升到 7%，它上升了 2 個 <em>百分點</em>。但作為相對變化，它上升了 40%，因為 2 ÷ 5 = 0.40。新聞報導經常把兩者混淆；它們不是同一回事，而這個差別很重要。</li>
+<li><strong>把百分比相加。</strong> 連續兩次 10% 的折扣不是 20% 的折扣。從 100 開始：第一次 10% 折扣後價格是 90；第二次 10% 從 90 中扣除，剩下 81。總節省是 19%，不是 20%。接連適用的百分比是相乘——不是相加。</li>
+<li><strong>在變化問題中除以新數值。</strong> 百分比變化永遠以您的起點來衡量。從 80 上升到 100 是增加 25%，反過來從 100 下跌到 80 是減少 20%——同樣是 20 個單位，但百分比不同，因為起點不同。</li>
+<li><strong>忘記 × 100 這一步。</strong> 用部分除以整體得到像 0.76 這樣的小數。那還不是百分比；乘以 100 得到 76%。同樣，從百分比開始時要記得 ÷ 100 這一步：15% 在乘法中表示 0.15，而不是 15。</li>
+<li><strong>以為百分比會互相抵消。</strong> 價格上升 50% 然後下跌 50%，不會回到起點：100 上升到 150，然後下跌 75 到 75。相同百分比的增加與減少不會互相抵消，因為每一次都是以不同的基數計算的。</li>
+</ul>
+
+<h2>常見問題</h2>
+<h3>不用計算機，如何求一個數的百分之幾？</h3>
+<p>先把小數點向左移一位，求出 10%。從那裡您可以組成大多數常見百分比：加倍得到 20%，減半得到 5%，把 10% 與 5% 相加得到 15%，或取該數的四分之一得到 25%。</p>
+<h3>百分比可以超過 100% 嗎？</h3>
+<p>可以。超過 100 的百分比只是表示該數量比您拿來比較的整體更大。如果一個城鎮的人口從 1,000 增長到 1,250，新人口是舊人口的 125%——這與增加 25% 是同一個事實。</p>
+<h3>如何把分數換成百分比？</h3>
+<p>把上面的數字除以下面的數字，然後乘以 100。例如，3 ÷ 4 = 0.75，而 0.75 × 100 = 75%，所以四分之三是 75%。</p>
+<h3>檢查答案最快的方法是什麼？</h3>
+<p>把計算倒過來做。如果您算出 200 的 15% 是 30，檢查 30 ÷ 200 = 0.15，也就是 15%。粗略估算也能抓出大錯誤：如果您算出的某物的 15% 比它的 20% 還大，那就出錯了。</p>
+
+<p><em>作者：Aurang Zeb Loona — Loona Automation</em></p>
+<p>立即用免費的 <a href="https://calculators.loonaautomation.com/">Loona Calculators</a> 試試——包括能處理全部三種問題類型的百分比計算機，無需註冊、無需下載。更多免費工具，請造訪 <a href="https://loonaautomation.com/zh-hant/">Loona Automation 首頁</a>.</p>
+<section><h2>相關工具與指南</h2><ul><li><a href="https://calculators.loonaautomation.com/">Loona Calculators</a></li><li><a href="https://loonaautomation.com/guides/emi-loan-calculator-guide.html">EMI 貸款計算機指南：EMI 如何計算</a></li><li><a href="https://loonaautomation.com/guides/how-to-calculate-zakat.html">如何計算天課（Zakat）</a></li><li><a href="https://loonaautomation.com/zh-hant/">Loona Automation — 所有免費工具</a></li><li><a href="https://loonaautomation.com/search/">搜尋所有 Loona 工具</a></li></ul></section>
+</main>
+<footer>
+<nav>
+<a href="../about.html">關於我們</a> |
+<a href="../contact.html">聯絡我們</a> |
+<a href="../../privacy-policy.html">隱私權政策</a> |
+<a href="../../terms.html">使用條款</a> |
+<a href="index.html">指南</a> |
+<a href="../faq.html">常見問題</a> |
+<a href="../how-we-work.html">我們的工作方式</a>
+</nav>
+</footer>
+<script>/*loona-pwa*/(function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../../sw.js').catch(function(){});});}var D=null;function S(){return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;}function B(m){if(S()||document.getElementById('loona-install-btn'))return;var b=document.createElement('button');b.id='loona-install-btn';b.type='button';b.textContent=String.fromCodePoint(0x1F4F2)+' 安裝應用程式';b.setAttribute('style','position:fixed;right:16px;bottom:16px;z-index:2147483000;background:#062e2a;color:#fff;border:1px solid #c9a227;border-radius:999px;padding:11px 18px;font:600 14px/1.2 system-ui,-apple-system,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer');b.addEventListener('click',function(){if(m==='p'&&D){D.prompt();D.userChoice.then(function(){D=null;b.remove();});}else{alert('安裝這個應用程式：請點按「分享」按鈕，然後選擇「加入主畫面」。');}});document.body.appendChild(b);}window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();D=e;B('p');});window.addEventListener('appinstalled',function(){var b=document.getElementById('loona-install-btn');if(b)b.remove();});if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!S()){window.addEventListener('load',function(){B('i');});}})();</script>
+</body>
+</html>
